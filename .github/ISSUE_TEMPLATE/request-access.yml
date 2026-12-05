@@ -30,3 +30,10 @@ body:
       label: Your first name (so the owner knows who you are)
     validations:
       required: true
+  - type: input
+    id: code
+    attributes:
+      label: Invite code (only if your invite email gave you one)
+      description: A link from the owner's invite email fills this in for you. Leave it empty if you have no code.
+    validations:
+      required: false
