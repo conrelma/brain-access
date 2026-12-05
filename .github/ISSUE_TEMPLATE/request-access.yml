@@ -23,6 +23,7 @@ body:
         - label: "data: company data sources (lakehouse, FlightAware, adsb.lol, QlikView, airport statistics, Reporting Data; how to connect, what is there, which source wins, reconciliation)"
         - label: "hermes: installing, running and fixing Hermes Agent on Mac or Linux, Telegram, skills, memory (personal Brain)"
         - label: "general: how the company makes things (brand, documents and decks, meetings and polls, Microsoft 365 and Asana with an assistant, IT and Innovation, company laptop setup)"
+        - label: "technical: Technical department recipes (maintenance planning, technical records, reliability, parts and engineering reports, TRAX and other technical systems)"
   - type: input
     id: name
     attributes:
