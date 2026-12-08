@@ -24,6 +24,8 @@ body:
         - label: "hermes: installing, running and fixing Hermes Agent on Mac or Linux, Telegram, skills, memory (personal Brain)"
         - label: "general: how the company makes things (brand, documents and decks, meetings and polls, Microsoft 365 and Asana with an assistant, IT and Innovation, company laptop setup)"
         - label: "technical: Technical department recipes (maintenance planning, technical records, reliability, parts and engineering reports, TRAX and other technical systems)"
+        - label: "marketing: Marketing department recipes (campaigns and content, brand and design, social media, website and app, marketing reporting)"
+        - label: "it: IT department recipes (payments and integrations, business systems, support, security and access, IT projects)"
   - type: input
     id: name
     attributes:

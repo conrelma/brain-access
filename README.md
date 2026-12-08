@@ -34,6 +34,8 @@ Claude Code or Codex on your own computer; the chat websites alone are not enoug
 | `data` | Company data sources (lakehouse, FlightAware, adsb.lol, QlikView, airport statistics, Reporting Data): how to connect, what is there, which source wins, reconciliation |
 | `general` | How the company makes things (brand, documents and decks, meetings and polls, Microsoft 365 and Asana with an assistant, IT and Innovation, company laptop setup) |
 | `technical` | Technical department recipes (maintenance planning, technical records, reliability, parts and engineering reports, TRAX and other technical systems) |
+| `marketing` | Marketing department recipes (campaigns and content, brand and design, social media, website and app, marketing reporting) |
+| `it` | IT department recipes (payments and integrations, business systems, support, security and access, IT projects) |
 
 When a Brain is added, add its line here and its short name to the BRAINS secret (Brain Kit Recipe 1).
 Add the same line to the request form, `.github/ISSUE_TEMPLATE/request-access.yml`.
